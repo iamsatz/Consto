@@ -1,3 +1,5 @@
+> Archived May 2026 project context, superseded by the root `CLAUDE.md` and `docs/prd/`. Renamed from `CLAUDE.md` so Claude Code no longer auto-loads its outdated facts (WhatsApp from day one, PWA only, 3 PRDs) when reading files in this folder. Kept for history only.
+
 # CLAUDE.md — Consto OS Project Context
 
 This file is auto-read by Claude Code. It tells you everything you need to build Consto.
