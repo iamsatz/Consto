@@ -6,13 +6,13 @@ Owner: Sateesh (founder, designer, product). No code exists yet. Current phase: 
 
 ## Single source of truth
 
-- `docs/prd/` — the 8 product PRDs (June 2026). `00-MASTER.md` first, then `01-CONSTO-POS.md`, `02-CONSTO-AGENT.md`. **These win over anything older.**
-- `docs/research/` — Products.md, Products-Decisions.md (364 questions + CEO rulings), research notes, six persona reviews
-- `docs/decisions/` — convenience-store rulebook, category master, product-company strategy
-- `docs/archive/` — May 2026 PRDs (superseded) and session archives. Read for history only.
-- `PROCESS.md` — how we work, the gated plan, Claude Code vocabulary
-- `BACKLOG.md` — the task list. Update it when tasks move.
-- Root `*.html` + `concept-share/` — the public concept site (Vercel, static). Not the product.
+- `docs/prd/`: the 8 product PRDs (June 2026). `00-MASTER.md` first, then `01-CONSTO-POS.md`, `02-CONSTO-AGENT.md`. **These win over anything older.**
+- `docs/research/`: Products.md, Products-Decisions.md (364 questions + CEO rulings), research notes, six persona reviews
+- `docs/decisions/`: convenience-store rulebook, category master, product-company strategy
+- `docs/archive/`: May 2026 PRDs (superseded) and session archives. Read for history only. The May context file there is `ARCHIVED-CLAUDE.md` on purpose, so it does not auto-load.
+- `PROCESS.md`: how we work, the gated plan, Claude Code vocabulary
+- `BACKLOG.md`: the task list. Update it when tasks move.
+- Root `*.html` + `concept-share/`: the public concept site (Vercel, static). Not the product.
 
 ## Facts that changed in June 2026 (do not use the old values)
 
@@ -68,6 +68,10 @@ Design chain, no link skipped: person → user story → flow → screen → com
 **Brand voice (any AI-generated customer message):** customer's name always. Under 40 words. Telugu phrases where natural ("Baagunnara?", "Dhanyavaadalu"). Never ALL CAPS, never "Dear Customer". Sound like a caring person, never a system.
 
 **Design tokens:** saffron `#E8732A` (primary), sage `#6B8F71`, cream `#FAF5ED` (bg), deep `#1A1612` (text), gold `#D4A843`, terracotta `#C4583A`. Warm, not corporate. Mobile-first, large touch targets, Telugu + English.
+
+## Claude setup
+
+`.claude/settings.json` denies reading `.env`, `.env.*` and `*.pem` files, so secrets never enter the context. `.env` is already gitignored.
 
 ## Memory
 
